@@ -22,5 +22,10 @@ a {
 header p,
 footer p {
   color: var(--text-soft);
-  font-family: var(--font-mono);
+}
+
+nav,
+header p,
+footer {
+  font-family:var(--font-mono);
 }
