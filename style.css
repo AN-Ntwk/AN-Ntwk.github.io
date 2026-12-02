@@ -1,0 +1,22 @@
+:root {
+  --bg: #1f1d1b;
+  --card: #2d2a27;
+  --border: #54504a;
+  --text: #f1e8da;
+  --text-soft: #b3a99c;
+  --accent: #4de6c6;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+}
+
+header p,
+footer p {
+  color: var(--text-soft);
+}
