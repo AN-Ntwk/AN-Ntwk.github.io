@@ -5,11 +5,14 @@
   --text: #f1e8da;
   --text-soft: #b3a99c;
   --accent: #4de6c6;
+  --font-main: "Lora", Georgia, serif;
+  --font-mono: "Space Mono", "Courier New", monospace;
 }
 
 body {
   background-color: var(--bg);
   color: var(--text);
+  font-family: var(--font-main);
 }
 
 a {
@@ -19,4 +22,5 @@ a {
 header p,
 footer p {
   color: var(--text-soft);
+  font-family: var(--font-mono);
 }
